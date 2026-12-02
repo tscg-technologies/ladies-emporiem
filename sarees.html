@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sarees Showcase | Ladies Emporium</title>
+  <meta name="description" content="Explore Katan silk, organza pearl, and linen zari sarees at Ladies Emporium.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="sarees" data-default-category="sarees">
+  <div id="site-header-mount"></div>
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <a href="shop.html">Collections</a> <span>/</span> <span>Sarees</span></nav>
+        <h1 class="section-title">Sarees Showcase</h1>
+        <p class="section-subtitle">Timeless six-yard drapes in Dusty Rose Katan silk, scalloped floral organza, and breathable linen zari.</p>
+      </div>
+    </section>
+    <section class="section page-bottom-safe">
+      <div class="container">
+        <button type="button" class="btn btn--outline btn--sm mobile-filter-toggle" id="mobile-filter-toggle-btn">Show Filters</button>
+        <div class="shop-layout">
+          <aside class="filter-sidebar" id="catalog-filter-sidebar" aria-label="Showcase Filters">
+            <div class="filter-group"><div class="filter-group-title">Search</div><input type="search" id="catalog-search-input" class="form-input" placeholder="Search sarees..."></div>
+            <div class="filter-group"><div class="filter-group-title">Categories</div><div class="filter-options-list" id="filter-category-list"></div></div>
+            <div class="filter-group"><div class="filter-group-title">Collection Edit</div><select id="filter-collection-select" class="form-select"><option value="all">All Collections</option><option value="Everyday Elegance">Everyday Elegance</option><option value="Festive Collection">Festive Collection</option><option value="Wedding Wear">Wedding Wear</option><option value="Casual Fashion">Casual Fashion</option></select><label class="filter-checkbox" style="margin-top:0.75rem;"><input type="checkbox" id="filter-new-only"><span>New Arrivals Only</span></label></div>
+            <div class="filter-group"><div class="filter-group-title">Size</div><div class="size-filter-grid" id="filter-size-list"></div></div>
+            <div class="filter-group"><div class="filter-group-title">Colour</div><div class="colour-swatch-grid" id="filter-colour-list"></div></div>
+            <button type="button" class="btn btn--soft btn--sm btn--full" id="reset-filters-btn">Reset Filters</button>
+          </aside>
+          <div>
+            <div class="toolbar-inline">
+              <strong id="catalog-count-label" style="font-size:0.95rem; color:var(--color-secondary);">Loading...</strong>
+              <select id="catalog-sort-select" class="select-control" aria-label="Sort showcase"><option value="popularity">Sort: Most Requested</option><option value="newest">Sort: New Arrivals</option><option value="name">Sort: A – Z</option></select>
+            </div>
+            <div class="product-grid" id="catalog-product-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer-mount"></div>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

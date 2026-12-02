@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Enquiries | Ladies Emporium</title>
+  <meta name="description" content="Send a product or styling enquiry to the Ladies Emporium fictional demo boutique team.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="contact">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Contact &amp; Enquiries</span></nav>
+        <h1 class="section-title">Contact &amp; Product Enquiries</h1>
+        <p class="section-subtitle">Request pricing, availability, fabric swatches, or styling appointments for any showcased piece.</p>
+      </div>
+    </section>
+
+    <section class="section page-bottom-safe">
+      <div class="container">
+        <div class="checkout-layout">
+          <div class="panel-card">
+            <h2 style="font-size:1.65rem; margin-bottom:1rem;">Send an Enquiry</h2>
+            <form id="contact-demo-form" class="form-grid">
+              <div class="form-grid form-grid--2">
+                <div class="form-field">
+                  <label for="contact-name">Full Name</label>
+                  <input type="text" id="contact-name" class="form-input" placeholder="e.g. Meera Sharma" required>
+                </div>
+                <div class="form-field">
+                  <label for="contact-email">Email Address</label>
+                  <input type="email" id="contact-email" class="form-input" placeholder="meera@example.demo" required>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="contact-topic">Enquiry Topic</label>
+                <select id="contact-topic" class="form-select">
+                  <option>Product Pricing &amp; Availability</option>
+                  <option>Styling &amp; Sizing Guidance</option>
+                  <option>Bridal Trousseau Showcase</option>
+                  <option>Custom Tailoring &amp; Dress Materials</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="contact-msg">Message</label>
+                <textarea id="contact-msg" rows="5" class="form-textarea" placeholder="Share the outfit name or style you'd like more details on..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary">Submit Demo Enquiry</button>
+            </form>
+            <div id="contact-form-status" aria-live="polite"></div>
+          </div>
+
+          <aside class="panel-card" style="background-color:var(--color-white);">
+            <h2 style="font-size:1.55rem; margin-bottom:1rem;">Demo Boutique Details</h2>
+            <div style="display:grid; gap:1rem; font-size:0.94rem; color:var(--color-text-muted);">
+              <div>
+                <strong style="color:var(--color-text); display:block;">Flagship Showcase Address</strong>
+                24, Roseate Arcade, MG Road, Bengaluru 560001 (Fictional Demo Address)
+              </div>
+              <div>
+                <strong style="color:var(--color-text); display:block;">Demo Phone &amp; WhatsApp</strong>
+                +91 90000 00000 (Demo Number)
+              </div>
+              <div>
+                <strong style="color:var(--color-text); display:block;">Demo Email</strong>
+                hello@ladiesemporium.demo
+              </div>
+              <div>
+                <strong style="color:var(--color-text); display:block;">Showcase Hours</strong>
+                Monday – Saturday: 10:00 AM – 8:00 PM<br>Sunday: 11:00 AM – 6:00 PM
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
